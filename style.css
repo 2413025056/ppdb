@@ -1,0 +1,18 @@
+body {
+    background: #f4f6f9;
+    font-family: Arial;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-custom {
+    background: #4e73df;
+    color: white;
+}
+
+.btn-custom:hover {
+    background: #2e59d9;
+}
